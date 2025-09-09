@@ -1,0 +1,8 @@
+[package]
+name = "helloworld"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# weirui_std_rs = { version = "0.1.0", path = "../../weirui_std_rs" }
+weirui_std_rs = { git = "https://github.com/transairobot/weirui_std_rs.git", version = "0.1.0" }
